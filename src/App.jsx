@@ -2112,18 +2112,11 @@ export function App() {
                         onChange={(e) => setRsvpForm({ ...rsvpForm, gdprAccepted: e.target.checked })}
                         className="mt-1 rounded text-[#6B7B5E]"
                       />
-                      <span className="text-xs text-[#5C5B57] leading-relaxed">
-                        Acepto la{" "}
-                        <button
-                          type="button"
-                          onClick={() => setActiveModal("privacy")}
-                          className="underline text-[#4F5D44] font-semibold"
-                        >
-                          Política de Privacidad (RGPD)
-                        </button>{" "}
-                        y el tratamiento de mis datos y preferencias alimentarias para la organización de la boda.
+<span className="text-xs text-[#5C5B57] leading-relaxed">
+                        Acepto la Política de Privacidad y el tratamiento de mis datos y preferencias alimentarias para la organización de la boda.
                       </span>
-                    </label>
+
+                                          </label>
                   </div>
 
                   <div className="flex flex-col sm:flex-row items-center justify-end gap-3 pt-1">
