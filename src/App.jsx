@@ -49,9 +49,18 @@ import {
 } from 'lucide-react';
 
 // ============================================================================
-// 1. INICIALIZACIÓN SEGURA DE FIREBASE (CON FALLBACK EN MEMORIA SI NO HAY CONFIG)
+// 1. INICIALIZACIÓN DE FIREBASE PARA BODA-ASUN-JAVI
 // ============================================================================
-const appId = typeof __app_id !== 'undefined' ? __app_id : 'boda-digital-invitacion-v1';
+const appId = typeof __app_id !== 'undefined' ? __app_id : 'boda-asun-javi';
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDjUJ1IAj0IkEdXDcsA1zGfuJL1Jjag-f4",
+  authDomain: "boda-asun-javi.firebaseapp.com",
+  projectId: "boda-asun-javi",
+  storageBucket: "boda-asun-javi.firebasestorage.app",
+  messagingSenderId: "484672512110",
+  appId: "1:484672512110:web:a4d22f1f024d293c1d067f"
+};
 
 let firebaseServices = {
   app: null,
@@ -61,25 +70,20 @@ let firebaseServices = {
 };
 
 try {
-  if (typeof __firebase_config !== 'undefined' && __firebase_config) {
-    const parsedConfig =
-      typeof __firebase_config === 'string' ? JSON.parse(__firebase_config) : __firebase_config;
-    if (parsedConfig && parsedConfig.apiKey) {
-      const appInstance = initializeApp(parsedConfig);
-      firebaseServices = {
-        app: appInstance,
-        auth: getAuth(appInstance),
-        db: getFirestore(appInstance),
-        isConfigured: true
-      };
-    }
+  if (firebaseConfig && firebaseConfig.apiKey) {
+    const appInstance = initializeApp(firebaseConfig);
+    firebaseServices = {
+      app: appInstance,
+      auth: getAuth(appInstance),
+      db: getFirestore(appInstance),
+      isConfigured: true
+    };
   }
 } catch (err) {
-  console.warn('Firebase no configurado en este entorno; usando almacenamiento local en sesión.', err);
+  console.warn('Error al inicializar Firebase:', err);
 }
 
 const { auth, db, isConfigured: isFirebaseReady } = firebaseServices;
-
 // ============================================================================
 // 2. DATOS INICIALES DE LA BODA (TOTALMENTE EDITABLES DESDE EL PANEL ADMIN)
 // ============================================================================
