@@ -88,30 +88,30 @@ const { auth, db, isConfigured: isFirebaseReady } = firebaseServices;
 // 2. DATOS INICIALES DE LA BODA (TOTALMENTE EDITABLES DESDE EL PANEL ADMIN)
 // ============================================================================
 const DEFAULT_WEDDING_CONFIG = {
-  coupleNames: "Elena & Marcos",
-  weddingDate: "2026-09-19T17:30:00",
-  dateDisplay: "Sábado, 19 de Septiembre de 2026",
+  coupleNames: "Asun & Javi",
+  weddingDate: "2027-02-06T12:00:00",
+  dateDisplay: "Sábado, 6 de Febrero de 2027",
   heroQuote: "Hay momentos que merecen ser compartidos. ¡Nos casamos y queremos celebrarlo contigo!",
   heroImage:
     "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
   introText:
     "Con mucha ilusión queremos compartir contigo el día en que uniremos nuestras vidas. Aquí tienes los lugares de encuentro y todos los detalles para confirmar tu asistencia.",
   // Ubicación 1: Ceremonia / Iglesia
-  churchTitle: "Ceremonia Religiosa",
-  churchName: "Parroquia de Santa María del Valle",
-  churchTime: "17:30",
-  churchAddress: "Plaza de la Iglesia, 1, 28250 Torrelodones, Madrid",
+  churchTitle: "Ceremonia",
+  churchName: "Parroquia de Santa María del Alcor",
+  churchTime: "12:00",
+  churchAddress: "Parroquia de Santa María del Alcor, C. Sta. María del Alcor, 2, 41520 El Viso del Alcor, Sevilla",
   churchMapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Parroquia+Torrelodones+Madrid",
+    "https://maps.app.goo.gl/rZ6eCbSkSXMxHgAt8",
   churchMapsEmbedUrl:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3170.0354150991575!2d-5.721068023600199!3d37.388994734287614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1289c3592931eb%3A0xed4c2ce8cd3e1dfa!2sParroquia%20de%20Santa%20Mar%C3%ADa%20del%20Alcor!5e0!3m2!1ses!2ses!4v1797109403188!5m2!1ses!2ses",
   // Ubicación 2: Celebración / Finca
-  venueTitle: "Celebración y Banquete",
-  venueName: "Finca Los Olivos del Valle",
-  venueTime: "19:00",
-  venueAddress: "Camino de la Sierra, Km 14, 28250 Torrelodones, Madrid",
+  venueTitle: "Celebración",
+  venueName: "Hacienda Pino La Legua",
+  venueTime: "14:00",
+  venueAddress: "Hacienda Pino La Legua, Diseminado Diseminados 2, 401, 41410 Carmona, Sevilla",
   venueMapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Finca+Los+Olivos+Torrelodones+Madrid",
+    "https://maps.app.goo.gl/j7k4kcfGvvcZn8eL7",
   venueMapsEmbedUrl:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.2456964317753!2d-5.690332523455138!3d37.43130017207376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd128bcccc26bbb3%3A0x683cdfd97ad1fc67!2sHacienda%20Pino%20La%20Legua!5e0!3m2!1ses!2ses!4v1797113051293!5m2!1ses!2ses",
   // Aviso boda solo adultos
