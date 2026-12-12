@@ -119,11 +119,11 @@ const DEFAULT_WEDDING_CONFIG = {
   adultsOnlyMessage:
     "Con mucho cariño, hemos decidido que este sea un encuentro exclusivo para adultos. Esperamos que podáis acompañarnos y disfrutar de la celebración con nosotros.",
   // Teléfonos de contacto y plazo
-  rsvpDeadline: "15 de Agosto de 2026",
-  contactName1: "Elena",
-  contactPhone1: "+34 612 345 678",
-  contactName2: "Marcos",
-  contactPhone2: "+34 698 765 432",
+  rsvpDeadline: "6 de Enero de 2027",
+  contactName1: "Asun",
+  contactPhone1: "0000",
+  contactName2: "Javi",
+  contactPhone2: "0000",
   contactEmail: "boda.elenaymarcos@ejemplo.es",
   // Credenciales de acceso al portal privado de los novios
   adminUser: "novios2026",
