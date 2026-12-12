@@ -1740,14 +1740,7 @@ export function App() {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-5">
-              <button
-                type="button"
-                onClick={() => setActiveModal("privacy")}
-                className="hover:text-[#C5A46D] underline underline-offset-4 transition-colors"
-              >
-                Política de Privacidad (RGPD)
-              </button>
-
+             <span>Política de Privacidad (RGPD)</span>
               <button
                 type="button"
                 onClick={() => {
