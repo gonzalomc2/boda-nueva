@@ -104,7 +104,7 @@ const DEFAULT_WEDDING_CONFIG = {
   churchMapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Parroquia+Torrelodones+Madrid",
   churchMapsEmbedUrl:
-    "https://www.openstreetmap.org/export/embed.html?bbox=-3.9400%2C40.5700%2C-3.9200%2C40.5820&layer=mapnik&marker=40.5760%2C-3.9300",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3170.0354150991575!2d-5.721068023600199!3d37.388994734287614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1289c3592931eb%3A0xed4c2ce8cd3e1dfa!2sParroquia%20de%20Santa%20Mar%C3%ADa%20del%20Alcor!5e0!3m2!1ses!2ses!4v1797109403188!5m2!1ses!2ses",
   // Ubicación 2: Celebración / Finca
   venueTitle: "Celebración y Banquete",
   venueName: "Finca Los Olivos del Valle",
@@ -113,7 +113,7 @@ const DEFAULT_WEDDING_CONFIG = {
   venueMapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Finca+Los+Olivos+Torrelodones+Madrid",
   venueMapsEmbedUrl:
-    "https://www.openstreetmap.org/export/embed.html?bbox=-3.9500%2C40.5600%2C-3.9100%2C40.5900&layer=mapnik&marker=40.5765%2C-3.9292",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.2456964317753!2d-5.690332523455138!3d37.43130017207376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd128bcccc26bbb3%3A0x683cdfd97ad1fc67!2sHacienda%20Pino%20La%20Legua!5e0!3m2!1ses!2ses!4v1797113051293!5m2!1ses!2ses",
   // Aviso boda solo adultos
   adultsOnlyTitle: "Boda solo para adultos",
   adultsOnlyMessage:
