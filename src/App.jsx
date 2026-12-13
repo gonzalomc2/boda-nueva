@@ -1417,7 +1417,7 @@ export function App() {
               ¡Nos Casamos!
             </div>
 
-            <h1 className="font-serif-editorial text-5xl sm:text-6xl lg:text-7xl font-normal text-[#2C2C2A] leading-[1.08]">
+            <h1 className="font-serif-editorial text-5xl sm:text-6xl lg:text-7xl font-normal bg-gradient-to-r from-[#8C6D3F] via-[#C5A46D] to-[#8C6D3F] bg-clip-text text-transparent leading-[1.08]">
               {config.coupleNames}
             </h1>
 
